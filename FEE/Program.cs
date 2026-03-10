@@ -11,7 +11,7 @@ namespace Fee
                 Console.Write("Enter fees of student " + (i + 1) + ": ");
                 double fee = Convert.ToDouble(Console.ReadLine());
 
-                if (fee < 5000 || fee > 10000)
+                while (fee < 5000 || fee > 10000)
                 {
                     Console.Write("Re-enter fees for student " + (i + 1) + "it must be between 5k and 10k: ");
                     fee = Convert.ToDouble(Console.ReadLine());
